@@ -1,4 +1,4 @@
-import { createBrowserRouter, Navigate } from 'react-router';
+import { createHashRouter, Navigate } from 'react-router';
 import { AdminProductPage } from './admin/pages/product/AdminProductPage';
 import { AdminProductsPage } from './admin/pages/products/AdminProductsPage';
 import { LoginPage } from './auth/pages/login/LoginPage';
@@ -13,8 +13,8 @@ import { AdminRoute, NotAuthenticatedRoute } from './components/routes/Protected
 
 const AuthLayout = lazy(() => import('./auth/layouts/AuthLayout'));
 const AdminLayout = lazy(() => import('./admin/layouts/AdminLayout'));
-
-export const appRouter = createBrowserRouter([
+export const appRouter = createHashRouter([
+  // export const appRouter = createBrowserRouter([
   // MainRoutes
   {
     path: '/',
