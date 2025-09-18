@@ -3,7 +3,6 @@ import { appRouter } from './app.router';
 import { QueryClient, QueryClientProvider, useQuery } from '@tanstack/react-query';
 import { ReactQueryDevtools } from '@tanstack/react-query-devtools';
 import { Toaster } from 'sonner';
-import { checkAuthAction } from './auth/actions/check-auth.action';
 import type { PropsWithChildren } from 'react';
 import { CustomFullScreenLoading } from './components/custom/CustomFullScreenLoading';
 import { useAuthStore } from './auth/store/auth.store';
